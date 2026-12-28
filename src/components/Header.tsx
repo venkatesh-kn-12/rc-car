@@ -7,10 +7,10 @@ interface HeaderProps {
 
 export function Header({ activeLabel, onDownload }: HeaderProps) {
   return (
-    <header className="sticky top-0 z-30 h-14 bg-canvas/95 backdrop-blur-sm border-b border-hairline">
+    <header className="sticky top-0 z-30 h-14 bg-canvas/95 backdrop-blur-sm border-b border-hairline print:hidden">
       <div className="max-w-[1360px] mx-auto h-full px-5 sm:px-8 flex items-center justify-between gap-8">
         <a
-          href="#viewer"
+          href="#teardown"
           className="font-display text-lg font-bold tracking-tight text-ink whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-vermilion focus-visible:outline-offset-4 rounded-sm"
         >
           Forma 1:10
@@ -21,16 +21,22 @@ export function Header({ activeLabel, onDownload }: HeaderProps) {
           className="hidden md:flex items-center gap-7 text-sm font-medium text-ink-secondary"
         >
           <a
-            href="#viewer"
+            href="#teardown"
             className="hover:text-ink transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-vermilion focus-visible:outline-offset-4 rounded-sm"
           >
-            Viewer
+            Teardown
+          </a>
+          <a
+            href="#build-guide"
+            className="hover:text-ink transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-vermilion focus-visible:outline-offset-4 rounded-sm"
+          >
+            Build guide
           </a>
           <a
             href="#views"
             className="hover:text-ink transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-vermilion focus-visible:outline-offset-4 rounded-sm"
           >
-            Views
+            Plates
           </a>
           <a
             href="#architecture"
