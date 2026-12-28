@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f3f3f1;
+  --color-surface: #ffffff;
+  --color-sweep: #e3e4e6;
+  --color-ink: #141413;
+  --color-ink-secondary: #4e4e4a;
+  --color-ink-muted: #6c6c67;
+  --color-hairline: #dfdfd9;
+  --color-vermilion: #d9381e;
+  --color-vermilion-hover: #bc2f18;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Range input styling for compare slider accessibility */
+.compare-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 44px;
+  background: transparent;
+  cursor: ew-resize;
+}
+
+.compare-range::-moz-range-thumb {
+  width: 24px;
+  height: 44px;
+  background: transparent;
+  border: none;
+  cursor: ew-resize;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

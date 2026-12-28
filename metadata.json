@@ -1,0 +1,6 @@
+{
+  "name": "Forma 1:10 — Autonomous RC Studio",
+  "description": "Four-view studio photography showcase and chassis architecture viewer for an original 1:10 scale open-wheel autonomous RC race car robotics education kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
